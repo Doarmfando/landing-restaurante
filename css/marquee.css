@@ -1,0 +1,33 @@
+/* MARQUEE */
+.marquee-section {
+  background: var(--coral);
+  padding: 0.9rem 0;
+  overflow: hidden;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 25s linear infinite;
+}
+
+.marquee-track span {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  white-space: nowrap;
+  padding: 0 2rem;
+}
+
+.marquee-track span::after {
+  content: '✦';
+  margin-left: 2rem;
+  opacity: 0.7;
+}
+
+@keyframes marqueeScroll {
+  to { transform: translateX(-50%); }
+}

@@ -1,0 +1,37 @@
+/* ========================================
+   VARIABLES & BASE STYLES — Mar Brava
+   ======================================== */
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --deep-ocean: #0a1628;
+  --midnight: #0f1f3a;
+  --navy: #162d50;
+  --sea-blue: #1a4a7a;
+  --teal: #1b8a8a;
+  --seafoam: #3ec6c6;
+  --coral: #e8614d;
+  --coral-light: #ff7f6e;
+  --sand: #f5e6c8;
+  --cream: #faf3e7;
+  --pearl: #fff8f0;
+  --gold: #c8943e;
+  --gold-light: #e8b95a;
+  --white: #ffffff;
+  --text-dark: #0a1628;
+  --text-light: #f0e8d8;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-accent: 'Cormorant Garamond', Georgia, serif;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html { scroll-behavior: smooth; overflow-x: hidden; }
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background: var(--pearl);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}

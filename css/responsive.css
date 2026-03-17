@@ -1,0 +1,42 @@
+/* ========================================
+   RESPONSIVE — Mar Brava
+   ======================================== */
+
+@media (max-width: 1024px) {
+  .hero-content { grid-template-columns: 1fr; text-align: center; }
+  .hero-left { display: flex; flex-direction: column; align-items: center; }
+  .hero-right { display: none; }
+  .hero-btns { justify-content: center; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-visual { max-width: 400px; margin: 0 auto; }
+  .reservation-container { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .nav { padding: 1rem 1.5rem; }
+  .nav.scrolled { padding: 0.7rem 1.5rem; }
+  .nav-links { display: none; }
+  .nav-links.open {
+    display: flex; flex-direction: column; position: fixed; inset: 0;
+    background: rgba(10,22,40,0.97); backdrop-filter: blur(20px);
+    align-items: center; justify-content: center; gap: 2rem; z-index: 1000;
+  }
+  .nav-links.open a { font-size: 1.2rem; }
+  .hamburger { display: flex; }
+  .section-pad { padding: 5rem 1.5rem; }
+  .hero-content { padding: 7rem 1.5rem 5rem; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .about-features { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .footer-bottom { justify-content: center; text-align: center; }
+  .experience { padding: 6rem 1.5rem; }
+  .newsletter-form { flex-direction: column; }
+}
+
+@media (max-width: 480px) {
+  .hero-title { font-size: 2.5rem; }
+  .menu-tab { padding: 0.6rem 1.2rem; font-size: 0.72rem; }
+}

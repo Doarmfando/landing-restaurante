@@ -1,0 +1,23 @@
+/* ========================================
+   STYLES — Mar Brava Cevichería
+   Hoja principal que importa todos los CSS
+   ======================================== */
+
+/* Base: variables, reset, tipografía */
+@import url('variables.css');
+
+/* Componentes por sección */
+@import url('preloader.css');
+@import url('nav.css');
+@import url('hero.css');
+@import url('marquee.css');
+@import url('sections.css');
+@import url('about.css');
+@import url('menu.css');
+@import url('experience.css');
+@import url('testimonials.css');
+@import url('reservations.css');
+@import url('footer.css');
+
+/* Responsive */
+@import url('responsive.css');
