@@ -60,7 +60,7 @@
   box-shadow: 0 4px 15px rgba(0,0,0,0.04);
 }
 
-.info-item .ii-icon { font-size: 1.5rem; }
+.info-item .ii-icon { font-size: 1.3rem; color: var(--coral); display: flex; align-items: center; justify-content: center; width: 2.2rem; flex-shrink: 0; }
 
 .info-item .ii-label {
   font-size: 0.72rem;

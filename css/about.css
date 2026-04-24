@@ -36,13 +36,13 @@
   line-height: 1;
 }
 
-.about-img-emoji {
+.about-chef-img {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  font-size: 8rem;
-  filter: drop-shadow(0 10px 30px rgba(0,0,0,0.3));
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .about-experience {
@@ -117,5 +117,5 @@
   box-shadow: 0 8px 25px rgba(0,0,0,0.08);
 }
 
-.about-feature .feat-icon { font-size: 1.5rem; }
+.about-feature .feat-icon { font-size: 1.3rem; color: var(--coral); display: flex; align-items: center; }
 .about-feature .feat-text { font-size: 0.85rem; font-weight: 600; }

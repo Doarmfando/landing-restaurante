@@ -230,6 +230,7 @@
 .plate-emoji {
   font-size: clamp(6rem, 12vw, 10rem);
   filter: drop-shadow(0 10px 30px rgba(0,0,0,0.3));
+  color: var(--seafoam);
 }
 
 .plate-ring {
@@ -243,19 +244,26 @@
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .plate-ring::before {
-  content: '🍋';
+  content: '';
   position: absolute;
-  top: -10px;
+  top: -6px;
   left: 50%;
-  font-size: 1.5rem;
+  width: 12px;
+  height: 12px;
+  background: var(--coral);
+  border-radius: 50%;
+  transform: translateX(-50%);
 }
 
 .plate-ring::after {
-  content: '🌶️';
+  content: '';
   position: absolute;
-  bottom: -10px;
+  bottom: -6px;
   right: 10%;
-  font-size: 1.5rem;
+  width: 12px;
+  height: 12px;
+  background: var(--seafoam);
+  border-radius: 50%;
 }
 
 .plate-dots {
@@ -286,7 +294,7 @@
   font-weight: 500;
 }
 
-.float-badge .badge-icon { font-size: 1.4rem; }
+.float-badge .badge-icon { font-size: 1.4rem; color: var(--white); }
 
 .badge-1 { top: 15%; left: -10%; animation-delay: 0s; }
 .badge-2 { bottom: 20%; right: -15%; animation-delay: 1.5s; }
